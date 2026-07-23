@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li {
+    margin-left: 15px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+}
+
+/* ส่วน Banner ปรับให้คุมขนาดรูปน้องหมาให้อยู่ในกรอบ */
+section.banner {
+    background-color: rgb(27, 113, 211);
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden; /* ป้องกันรูปภาพล้นออกนอกแบนเนอร์ */
+}
+
+/* คุมขนาดรูปภาพภายใน banner */
+section.banner img {
+    max-height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+/* ปรับ main ให้ใช้ display: flex และแบ่งกล่องเท่าๆ กัน */
+main {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+main div {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+}
+
+main div img {
+    width: auto;
+    height: 150px; /* ปรับความสูงรูปด้านล่างให้พอดี */
+    object-fit: contain;
+}
+
+footer {
+    background-color: rgb(27, 113, 211);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
